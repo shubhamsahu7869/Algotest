@@ -1,0 +1,61 @@
+// Simple user data for table
+export const tableData = [
+  {
+    id: 1,
+    name: "John Doe",
+    email: "john.doe@example.com",
+    role: "Admin",
+    status: "Active",
+  },
+  {
+    id: 2,
+    name: "Jane Smith",
+    email: "jane.smith@example.com",
+    role: "User",
+    status: "Active",
+  },
+  {
+    id: 3,
+    name: "Mike Johnson",
+    email: "mike.j@example.com",
+    role: "Manager",
+    status: "Inactive",
+  },
+  {
+    id: 4,
+    name: "Sarah Williams",
+    email: "sarah.w@example.com",
+    role: "User",
+    status: "Active",
+  },
+  {
+    id: 5,
+    name: "David Brown",
+    email: "david.b@example.com",
+    role: "Admin",
+    status: "Active",
+  },
+  {
+    id: 6,
+    name: "Emily Davis",
+    email: "emily.d@example.com",
+    role: "User",
+    status: "Pending",
+    date: "2024-01-28",
+    amount: "₹7,650",
+  },
+  {
+    id: 7,
+    name: "Robert Miller",
+    email: "robert.m@example.com",
+    role: "Manager",
+    status: "Active",
+  },
+  {
+    id: 8,
+    name: "Lisa Anderson",
+    email: "lisa.a@example.com",
+    role: "User",
+    status: "Active",
+  },
+];
